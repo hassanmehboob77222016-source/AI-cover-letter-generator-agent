@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+python-dotenv
+langchain
+langchain-groq
+langgraph
+tavily-python
+aiofiles
+python-multipart
+cors
